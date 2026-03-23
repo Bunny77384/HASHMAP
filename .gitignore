@@ -1,0 +1,5 @@
+# Ignore everything
+*
+!.gitignore
+!HASH_MAP/
+!HASH_MAP/**
